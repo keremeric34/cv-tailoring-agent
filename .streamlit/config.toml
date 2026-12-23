@@ -1,0 +1,22 @@
+[server]
+# Yalnızca bu bilgisayardan erişilsin
+address = "localhost"
+maxUploadSize = 10
+# İlk açılıştaki e-posta sorusunu gösterme
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#0B6E69"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EFF5F4"
+textColor = "#17262A"
+borderColor = "#D3DEDD"
+baseRadius = "10px"
+headingFontWeights = 650

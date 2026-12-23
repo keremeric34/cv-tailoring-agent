@@ -1,0 +1,16 @@
+Veri Analisti (Yeni Mezun) - Farazi Market Zinciri, İstanbul
+
+Satış ve stok verilerinden içgörü üreterek kategori ekiplerine destek olacak bir veri analisti arıyoruz.
+
+İş tanımı: Haftalık satış raporlarının hazırlanması, veri temizleme, yönetim için gösterge panelleri oluşturulması.
+
+Beklentilerimiz:
+- Mühendislik, istatistik veya ilgili bir bölümden mezun
+- İyi derecede SQL
+- İleri düzey Excel
+- Python ile veri analizi (pandas)
+- Power BI veya Tableau ile raporlama deneyimi
+- Temel istatistik bilgisi
+- Güçlü iletişim ve sunum becerisi
+
+Perakende sektöründe staj deneyimi tercih sebebidir.

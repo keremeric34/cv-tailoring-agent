@@ -1,0 +1,463 @@
+{
+ "name": "06_is_analisti",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-21",
+ "job": "İş Analisti (Junior) - Temsili Sigorta A.Ş., İzmir\n\nYazılım ve iş birimleri arasında köprü kuracak, ihtiyaçları analiz edip dokümante edecek ekip arkadaşı arıyoruz.\n\nAranan özellikler:\n- Endüstri, Bilgisayar, Yazılım Mühendisliği veya benzeri bölümlerden mezun\n- Analitik düşünme ve problem çözme\n- İhtiyaç analizi ve dokümantasyon becerisi\n- SQL ile sorgu yazabilme\n- MS Office, özellikle Excel\n- Etkili iletişim ve ekip çalışması\n- İyi derecede İngilizce\n\nArtı değer katacak özellikler:\n- Figma veya Balsamiq ile ekran tasarımı\n- UML veya BPMN bilgisi\n- Sigorta sektörü deneyimi",
+ "result": {
+  "original": "Deniz Örnek\nYazılım Mühendisliği Öğrencisi\ndeniz.ornek@example.com | +90 555 000 00 00 | İzmir | github.com/example-deniz\nÖzet\nWeb uygulamaları ve veri analiziyle ilgilenen 4. sınıf yazılım mühendisliği öğrencisi. İki staj ve üç ders\nprojesi tamamladı.\nEğitim\nÖrnek Üniversitesi, Yazılım Mühendisliği (Lisans)\n2022 - 2027 (beklenen)\n• Genel not ortalaması: 3.21 / 4.00\n• İlgili dersler: Veri Yapıları, Veritabanı Sistemleri, Yazılım Testi, İstatistik\nDeneyim\nYazılım Stajyeri, Kurgu Teknoloji A.Ş.\nHaziran 2025 - Ağustos 2025, İzmir\n• Flask ile geliştirilen stok takip uygulamasına 6 REST API uç noktası ekledi\n• PostgreSQL sorgularını düzenleyerek bir raporun süresini 12 saniyeden 4 saniyeye indirdi\n• pytest ile 35 birim testi yazdı\n• Ekip içinde Git ve kod inceleme sürecine katıldı\nVeri Analizi Stajyeri, Hayali Perakende Ltd.\nTemmuz 2024 - Ağustos 2024, İzmir\n• Haftalık satış verilerini Excel ve Python (pandas) ile temizledi\n• Mağaza bazlı satış raporlarının hazırlanmasına destek verdi\nProjeler\nKampüs Etkinlik Uygulaması\n2025\n• React ve Flask ile 4 kişilik ekipte geliştirildi; ön yüzün etkinlik sayfalarını yaptı\nEv Fiyatı Tahmini\n2025\n• scikit-learn ile regresyon modeli kurdu, sonuçları matplotlib ile görselleştirdi\nKütüphane Otomasyonu\n2024\n• Java ve MySQL ile masaüstü uygulaması geliştirdi\nBeceriler\n• Programlama: Python (iyi), JavaScript (orta), Java (temel), SQL (orta)\n• Araçlar: Git, Linux (temel), Excel, Figma (temel)\n• Diller: Türkçe (ana dil), İngilizce (B2)\nGönüllülük\nEtkinlik Sorumlusu, Örnek Üniversitesi Yazılım Kulübü\n2023 - 2025\n• 5 atölyenin planlanmasında ve duyurusunda görev aldı",
+  "analysis": {
+   "title": "İş Analisti (Junior)",
+   "company": "Temsili Sigorta A.Ş.",
+   "language": "tr",
+   "summary": "Temsili Sigorta A.Ş. bünyesinde yazılım ve iş birimleri arasında köprü kuracak, analitik yönü kuvvetli junior iş analisti aranıyor.",
+   "requirements": [
+    {
+     "text": "Endüstri, Bilgisayar, Yazılım Mühendisliği veya benzeri bölümlerden mezun olmak",
+     "importance": "must"
+    },
+    {
+     "text": "Analitik düşünme ve problem çözme yetkinliğine sahip olmak",
+     "importance": "must"
+    },
+    {
+     "text": "İhtiyaç analizi yapabilmek ve dokümantasyon hazırlamak",
+     "importance": "must"
+    },
+    {
+     "text": "SQL ile sorgu yazabilmek",
+     "importance": "must"
+    },
+    {
+     "text": "MS Office programlarını, özellikle Excel'i etkin kullanabilmek",
+     "importance": "must"
+    },
+    {
+     "text": "Etkili iletişim kurabilmek ve ekip çalışmasına yatkın olmak",
+     "importance": "must"
+    },
+    {
+     "text": "İyi derecede İngilizce bilmek",
+     "importance": "must"
+    },
+    {
+     "text": "Figma veya Balsamiq ile ekran tasarımı yapabilmek",
+     "importance": "nice"
+    },
+    {
+     "text": "UML veya BPMN bilgisine sahip olmak",
+     "importance": "nice"
+    },
+    {
+     "text": "Sigorta sektörü deneyimi bulunmak",
+     "importance": "nice"
+    }
+   ],
+   "keywords": [
+    "İş Analisti",
+    "İhtiyaç analizi",
+    "Dokümantasyon",
+    "SQL",
+    "MS Office",
+    "Excel",
+    "İngilizce",
+    "Figma",
+    "Balsamiq",
+    "UML",
+    "BPMN",
+    "Sigorta sektörü"
+   ]
+  },
+  "draft": {
+   "cv": {
+    "full_name": "Deniz Örnek",
+    "contact": [
+     "deniz.ornek@example.com",
+     "+90 555 000 00 00",
+     "İzmir",
+     "github.com/example-deniz"
+    ],
+    "headline": "Yazılım Mühendisliği Öğrencisi",
+    "summary": "SQL ve Excel konularında bilgili, İngilizce bilen 4. sınıf yazılım mühendisliği öğrencisi.",
+    "sections": [
+     {
+      "title": "Beceriler",
+      "entries": [
+       {
+        "heading": "",
+        "subheading": "",
+        "bullets": [
+         "SQL (orta)",
+         "Excel",
+         "Figma (temel)",
+         "Python (iyi)",
+         "JavaScript (orta)",
+         "Java (temel)",
+         "Git",
+         "Linux (temel)",
+         "Türkçe (ana dil)",
+         "İngilizce (B2)"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Deneyim",
+      "entries": [
+       {
+        "heading": "Yazılım Stajyeri, Kurgu Teknoloji A.Ş.",
+        "subheading": "Haziran 2025 - Ağustos 2025, İzmir",
+        "bullets": [
+         "Flask ile geliştirilen stok takip uygulamasına 6 REST API uç noktası ekledi",
+         "PostgreSQL sorgularını düzenleyerek bir raporun süresini 12 saniyeden 4 saniyeye indirdi",
+         "pytest ile 35 birim testi yazdı",
+         "Ekip içinde Git ve kod inceleme sürecine katıldı"
+        ]
+       },
+       {
+        "heading": "Veri Analizi Stajyeri, Hayali Perakende Ltd.",
+        "subheading": "Temmuz 2024 - Ağustos 2024, İzmir",
+        "bullets": [
+         "Haftalık satış verilerini Excel ve Python (pandas) ile temizledi",
+         "Mağaza bazlı satış raporlarının hazırlanmasına destek verdi"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Eğitim",
+      "entries": [
+       {
+        "heading": "Örnek Üniversitesi, Yazılım Mühendisliği (Lisans)",
+        "subheading": "2022 - 2027 (beklenen)",
+        "bullets": [
+         "Genel not ortalaması: 3.21 / 4.00",
+         "İlgili dersler: Veri Yapıları, Veritabanı Sistemleri, Yazılım Testi, İstatistik"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Projeler",
+      "entries": [
+       {
+        "heading": "Kampüs Etkinlik Uygulaması",
+        "subheading": "2025",
+        "bullets": [
+         "React ve Flask ile 4 kişilik ekipte geliştirildi; ön yüzün etkinlik sayfalarını yaptı"
+        ]
+       },
+       {
+        "heading": "Ev Fiyatı Tahmini",
+        "subheading": "2025",
+        "bullets": [
+         "scikit-learn ile regresyon modeli kurdu, sonuçları matplotlib ile görselleştirdi"
+        ]
+       },
+       {
+        "heading": "Kütüphane Otomasyonu",
+        "subheading": "2024",
+        "bullets": [
+         "Java ve MySQL ile masaüstü uygulaması geliştirdi"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Gönüllülük",
+      "entries": [
+       {
+        "heading": "Etkinlik Sorumlusu, Örnek Üniversitesi Yazılım Kulübü",
+        "subheading": "2023 - 2025",
+        "bullets": [
+         "5 atölyenin planlanmasında ve duyurusunda görev aldı"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "cover_letter": [
+    "Sayın Temsili Sigorta A.Ş. Yetkilisi,",
+    "Örnek Üniversitesi Yazılım Mühendisliği 4. sınıf öğrencisi olarak, Temsili Sigorta A.Ş. bünyesindeki İş Analisti (Junior) pozisyonuna başvurmaktan mutluluk duyuyorum. Stajlarım ve projelerim süresince edindiğim teknik altyapı, SQL, Excel ve ekip çalışması deneyimlerimi ilanınızdaki kriterler doğrultusunda şirketinize taşımayı hedefliyorum.",
+    "Kurgu Teknoloji A.Ş. ve Hayali Perakende Ltd. stajlarımda Excel kullanarak veri temizleme, PostgreSQL sorgularını düzenleme ve ekiplerle uyumlu çalışma fırsatı buldum. Kampüs Etkinlik Uygulaması gibi projelerde 4 kişilik ekiplerle çalıştım. Ayrıca Figma ile temel düzeyde ekran tasarımı bilgisine sahibim ve iyi derecede İngilizce biliyorum.",
+    "Yazılım ve iş birimleri arasında köprü kuracak bu rolde katkı sağlamaya hazırım. Başvurumu değerlendirdiğiniz için teşekkür eder, mülakat vesilesiyle detayları görüşmeyi dilerim.",
+    "Saygılarımla,",
+    "Deniz Örnek"
+   ],
+   "changes": [
+    "Beceriler bölümü ilk sıraya alındı ve ilandaki SQL, Excel, Figma, İngilizce gibi anahtar kelimeler öne taşındı.",
+    "Özet kısmından orijinalde olmayan 'ihtiyaç analizi' ifadesi çıkarıldı.",
+    "Ön yazıdan orijinalde geçmeyen 'analitik düşünme ve problem çözme' ifadeleri çıkarılarak orijinal CV ile uyumlu hale getirildi."
+   ]
+  },
+  "first_issues": [
+   {
+    "line_id": "C7",
+    "text": "İhtiyaç analizi, SQL ve Excel konularında deneyimli, İngilizce bilen 4. sınıf yazılım mühendisliği öğrencisi.",
+    "kind": "unsupported",
+    "explanation": "İhtiyaç analizi orijinal CV'de yer almamaktadır."
+   },
+   {
+    "line_id": "M3",
+    "text": "Kurgu Teknoloji A.Ş. ve Hayali Perakende Ltd. stajlarımda Excel kullanarak veri temizleme, PostgreSQL sorgularını düzenleme ve ekiplerle uyumlu çalışma fırsatı buldum. Kampüs Etkinlik Uygulaması gibi projelerde 4 kişilik ekiplerle çalışarak analitik düşünme ve problem çözme becerilerimi geliştirdim. Ayrıca Figma ile temel düzeyde ekran tasarımı bilgisine sahibim ve iyi derecede İngilizce biliyorum.",
+    "kind": "unsupported",
+    "explanation": "'analitik düşünme ve problem çözme' ifadeleri orijinal CV'de geçmemektedir."
+   }
+  ],
+  "issues": [],
+  "weak_evidence": [],
+  "matches": {
+   "matches": [
+    {
+     "requirement_id": "R1",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R2",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R3",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R4",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R5",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R6",
+     "document_a": "partial",
+     "document_b": "partial"
+    },
+    {
+     "requirement_id": "R7",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R8",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R9",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R10",
+     "document_a": "missing",
+     "document_b": "missing"
+    }
+   ]
+  },
+  "before": {
+   "total": 51,
+   "requirements": 0.5882352941176471,
+   "keywords": 0.33333333333333337,
+   "missing_keywords": [
+    "İş Analisti",
+    "İhtiyaç analizi",
+    "Dokümantasyon",
+    "MS Office",
+    "Balsamiq",
+    "UML",
+    "BPMN",
+    "Sigorta sektörü"
+   ]
+  },
+  "after": {
+   "total": 51,
+   "requirements": 0.5882352941176471,
+   "keywords": 0.33333333333333337,
+   "missing_keywords": [
+    "İş Analisti",
+    "İhtiyaç analizi",
+    "Dokümantasyon",
+    "MS Office",
+    "Balsamiq",
+    "UML",
+    "BPMN",
+    "Sigorta sektörü"
+   ]
+  },
+  "ats_before": {
+   "total": 86,
+   "checks": [
+    {
+     "label": "E-posta okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "E-posta adresini düz metin yaz."
+    },
+    {
+     "label": "Telefon okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Telefonu düz metin yaz."
+    },
+    {
+     "label": "Standart başlık: Deneyim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Deneyim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Eğitim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Eğitim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Beceriler",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Beceriler\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Özet",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Ayrı satırda \"Özet\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Tek sütun, tablo ve görsel yok",
+     "value": 1.0,
+     "weight": 20,
+     "tip": "Bulunan: . Bunlar okuma sırasını bozabilir."
+    },
+    {
+     "label": "Tarihler okunuyor",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yılları dört haneli yaz (2024 - 2025)."
+    },
+    {
+     "label": "Madde işaretleri",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Görevleri maddeler hâlinde yaz."
+    },
+    {
+     "label": "Bozuk karakter yok",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yaygın bir yazı tipi kullan."
+    },
+    {
+     "label": "Uygun uzunluk",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "233 kelime. 100-1000 arası önerilir."
+    },
+    {
+     "label": "İlan terimleri CV'nin üst kısmında",
+     "value": 0.0,
+     "weight": 15,
+     "tip": "Daha yukarıda geçmesi iyi olur: SQL, Excel, İngilizce, Figma"
+    }
+   ]
+  },
+  "ats_after": {
+   "total": 100,
+   "checks": [
+    {
+     "label": "E-posta okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "E-posta adresini düz metin yaz."
+    },
+    {
+     "label": "Telefon okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Telefonu düz metin yaz."
+    },
+    {
+     "label": "Standart başlık: Deneyim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Deneyim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Eğitim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Eğitim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Beceriler",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Beceriler\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Özet",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Ayrı satırda \"Özet\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Tek sütun, tablo ve görsel yok",
+     "value": 1.0,
+     "weight": 20,
+     "tip": "Bulunan: . Bunlar okuma sırasını bozabilir."
+    },
+    {
+     "label": "Tarihler okunuyor",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yılları dört haneli yaz (2024 - 2025)."
+    },
+    {
+     "label": "Madde işaretleri",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Görevleri maddeler hâlinde yaz."
+    },
+    {
+     "label": "Bozuk karakter yok",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yaygın bir yazı tipi kullan."
+    },
+    {
+     "label": "Uygun uzunluk",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "231 kelime. 100-1000 arası önerilir."
+    },
+    {
+     "label": "İlan terimleri CV'nin üst kısmında",
+     "value": 1.0,
+     "weight": 15,
+     "tip": "Daha yukarıda geçmesi iyi olur: "
+    }
+   ]
+  },
+  "seconds": 53.019825200000014,
+  "steps": {
+   "İlan analiz ediliyor": 1.6133630000003905,
+   "CV ve ön yazı yazılıyor": 4.1897422000001825,
+   "Doğruluk kontrol ediliyor": 21.5263173000003,
+   "Bulunan sorunlar düzeltiliyor": 5.29843880000044,
+   "Düzeltme kontrol ediliyor": 18.698422800000117,
+   "Uyum puanı hesaplanıyor": 1.5430596999995032
+  },
+  "usage": {
+   "input_tokens": 11010,
+   "output_tokens": 21250,
+   "calls": 6,
+   "waited": 45.0
+  }
+ }
+}

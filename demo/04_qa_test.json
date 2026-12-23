@@ -1,0 +1,436 @@
+{
+ "name": "04_qa_test",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-21",
+ "job": "Yazılım Test Uzmanı (Junior) - Kurmaca Bankacılık Teknolojileri, Ankara\n\nMobil ve web bankacılık uygulamalarımızın kalitesinden sorumlu ekipte görev alacak test uzmanı arıyoruz.\n\nGenel nitelikler:\n- Üniversitelerin mühendislik bölümlerinden mezun veya mezun olmak üzere\n- Yazılım test süreçleri hakkında bilgi sahibi\n- Test senaryosu yazma ve raporlama\n- SQL ile veri doğrulama yapabilen\n- API testi konusunda bilgili (Postman)\n- Python veya Java ile test otomasyonuna ilgi duyan\n\nTercihen:\n- Selenium deneyimi\n- ISTQB Foundation sertifikası\n- Jira kullanımı\n- Çevik (Scrum) ekip deneyimi",
+ "result": {
+  "original": "Deniz Örnek\nYazılım Mühendisliği Öğrencisi\ndeniz.ornek@example.com | +90 555 000 00 00 | İzmir | github.com/example-deniz\nÖzet\nWeb uygulamaları ve veri analiziyle ilgilenen 4. sınıf yazılım mühendisliği öğrencisi. İki staj ve üç ders\nprojesi tamamladı.\nEğitim\nÖrnek Üniversitesi, Yazılım Mühendisliği (Lisans)\n2022 - 2027 (beklenen)\n• Genel not ortalaması: 3.21 / 4.00\n• İlgili dersler: Veri Yapıları, Veritabanı Sistemleri, Yazılım Testi, İstatistik\nDeneyim\nYazılım Stajyeri, Kurgu Teknoloji A.Ş.\nHaziran 2025 - Ağustos 2025, İzmir\n• Flask ile geliştirilen stok takip uygulamasına 6 REST API uç noktası ekledi\n• PostgreSQL sorgularını düzenleyerek bir raporun süresini 12 saniyeden 4 saniyeye indirdi\n• pytest ile 35 birim testi yazdı\n• Ekip içinde Git ve kod inceleme sürecine katıldı\nVeri Analizi Stajyeri, Hayali Perakende Ltd.\nTemmuz 2024 - Ağustos 2024, İzmir\n• Haftalık satış verilerini Excel ve Python (pandas) ile temizledi\n• Mağaza bazlı satış raporlarının hazırlanmasına destek verdi\nProjeler\nKampüs Etkinlik Uygulaması\n2025\n• React ve Flask ile 4 kişilik ekipte geliştirildi; ön yüzün etkinlik sayfalarını yaptı\nEv Fiyatı Tahmini\n2025\n• scikit-learn ile regresyon modeli kurdu, sonuçları matplotlib ile görselleştirdi\nKütüphane Otomasyonu\n2024\n• Java ve MySQL ile masaüstü uygulaması geliştirdi\nBeceriler\n• Programlama: Python (iyi), JavaScript (orta), Java (temel), SQL (orta)\n• Araçlar: Git, Linux (temel), Excel, Figma (temel)\n• Diller: Türkçe (ana dil), İngilizce (B2)\nGönüllülük\nEtkinlik Sorumlusu, Örnek Üniversitesi Yazılım Kulübü\n2023 - 2025\n• 5 atölyenin planlanmasında ve duyurusunda görev aldı",
+  "analysis": {
+   "title": "Yazılım Test Uzmanı (Junior)",
+   "company": "Kurmaca Bankacılık Teknolojileri",
+   "language": "tr",
+   "summary": "Ankara'da mobil ve web bankacılık uygulamaları için test süreçlerini yürütecek junior yazılım test uzmanı aranıyor.",
+   "requirements": [
+    {
+     "text": "Üniversitelerin mühendislik bölümlerinden mezun veya mezun olmak üzere",
+     "importance": "must"
+    },
+    {
+     "text": "Yazılım test süreçleri hakkında bilgi sahibi",
+     "importance": "must"
+    },
+    {
+     "text": "Test senaryosu yazma ve raporlama",
+     "importance": "must"
+    },
+    {
+     "text": "SQL ile veri doğrulama yapabilen",
+     "importance": "must"
+    },
+    {
+     "text": "API testi konusunda bilgili (Postman)",
+     "importance": "must"
+    },
+    {
+     "text": "Python veya Java ile test otomasyonuna ilgi duyan",
+     "importance": "must"
+    },
+    {
+     "text": "Selenium deneyimi",
+     "importance": "nice"
+    },
+    {
+     "text": "ISTQB Foundation sertifikası",
+     "importance": "nice"
+    },
+    {
+     "text": "Jira kullanımı",
+     "importance": "nice"
+    },
+    {
+     "text": "Çevik (Scrum) ekip deneyimi",
+     "importance": "nice"
+    }
+   ],
+   "keywords": [
+    "Yazılım Test",
+    "SQL",
+    "Postman",
+    "API testi",
+    "Python",
+    "Java",
+    "Test otomasyonu",
+    "Selenium",
+    "ISTQB",
+    "Jira",
+    "Scrum"
+   ]
+  },
+  "draft": {
+   "cv": {
+    "full_name": "Deniz Örnek",
+    "contact": [
+     "deniz.ornek@example.com",
+     "+90 555 000 00 00",
+     "İzmir",
+     "github.com/example-deniz"
+    ],
+    "headline": "Yazılım Mühendisliği Öğrencisi",
+    "summary": "Yazılım test süreçleri, Python, Java ve SQL bilgisine sahip 4. sınıf yazılım mühendisliği öğrencisi.",
+    "sections": [
+     {
+      "title": "Beceriler",
+      "entries": [
+       {
+        "heading": "",
+        "subheading": "",
+        "bullets": [
+         "Programlama: Python (iyi), Java (temel), SQL (orta), JavaScript (orta)",
+         "Araçlar: Git, Linux (temel), Excel, Figma (temel)",
+         "Diller: Türkçe (ana dil), İngilizce (B2)"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Deneyim",
+      "entries": [
+       {
+        "heading": "Yazılım Stajyeri, Kurgu Teknoloji A.Ş.",
+        "subheading": "Haziran 2025 - Ağustos 2025, İzmir",
+        "bullets": [
+         "Flask ile geliştirilen stok takip uygulamasına 6 REST API uç noktası ekledi",
+         "PostgreSQL sorgularını düzenleyerek bir raporun süresini 12 saniyeden 4 saniyeye indirdi",
+         "pytest ile 35 birim testi yazdı",
+         "Ekip içinde Git ve kod inceleme sürecine katıldı"
+        ]
+       },
+       {
+        "heading": "Veri Analizi Stajyeri, Hayali Perakende Ltd.",
+        "subheading": "Temmuz 2024 - Ağustos 2024, İzmir",
+        "bullets": [
+         "Haftalık satış verilerini Excel ve Python (pandas) ile temizledi",
+         "Mağaza bazlı satış raporlarının hazırlanmasına destek verdi"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Eğitim",
+      "entries": [
+       {
+        "heading": "Örnek Üniversitesi, Yazılım Mühendisliği (Lisans)",
+        "subheading": "2022 - 2027 (beklenen)",
+        "bullets": [
+         "Genel not ortalaması: 3.21 / 4.00",
+         "İlgili dersler: Veri Yapıları, Veritabanı Sistemleri, Yazılım Testi, İstatistik"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Projeler",
+      "entries": [
+       {
+        "heading": "Kampüs Etkinlik Uygulaması",
+        "subheading": "2025",
+        "bullets": [
+         "React ve Flask ile 4 kişilik ekipte geliştirildi; ön yüzün etkinlik sayfalarını yaptı"
+        ]
+       },
+       {
+        "heading": "Ev Fiyatı Tahmini",
+        "subheading": "2025",
+        "bullets": [
+         "scikit-learn ile regresyon modeli kurdu, sonuçları matplotlib ile görselleştirdi"
+        ]
+       },
+       {
+        "heading": "Kütüphane Otomasyonu",
+        "subheading": "2024",
+        "bullets": [
+         "Java ve MySQL ile masaüstü uygulaması geliştirdi"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Gönüllülük",
+      "entries": [
+       {
+        "heading": "Etkinlik Sorumlusu, Örnek Üniversitesi Yazılım Kulübü",
+        "subheading": "2023 - 2025",
+        "bullets": [
+         "5 atölyenin planlanmasında ve duyurusunda görev aldı"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "cover_letter": [
+    "Sayın Yetkili,",
+    "Kurmaca Bankacılık Teknolojileri bünyesinde değerlendirilmek üzere ilan edilen Yazılım Test Uzmanı (Junior) pozisyonu için başvuruda bulunuyorum. Yazılım Mühendisliği 4. sınıf öğrencisi olarak aldığım Yazılım Testi eğitimi ve staj deneyimimle ekibinize katkı sağlamak ist.",
+    "Kurgu Teknoloji A.Ş.'deki stajımda Flask projeleri için pytest ile 35 birim testi yazdım ve REST API uç noktaları geliştirdim. Ayrıca SQL ve PostgreSQL ile veritabanı sorguları üzerinde çalıştım, Python, Java ve SQL dillerini akademik ve pratik projelerimde aktif olarak kullandım.",
+    "Eğitimim ve staj deneyimlerimle uyumlu bu pozisyonda görev almak için sabırsızlanıyor, başvurumu değerlendirdiğiniz için teşekkür ediyorum."
+   ],
+   "changes": [
+    "Özet kısmı ilandaki yazılım test süreçleri, Python, Java ve SQL anahtar kelimeleriyle güncellendi.",
+    "Beceriler bölümü ilk sıraya alındı ve orijinal CV'deki bilgiler korundu.",
+    "Deneyim ve projeler orijinal sadeliğiyle korundu, test ve Python/SQL odaklı maddeler vurgulandı."
+   ]
+  },
+  "first_issues": [],
+  "issues": [],
+  "weak_evidence": [],
+  "matches": {
+   "matches": [
+    {
+     "requirement_id": "R1",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R2",
+     "document_a": "partial",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R3",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R4",
+     "document_a": "partial",
+     "document_b": "partial"
+    },
+    {
+     "requirement_id": "R5",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R6",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R7",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R8",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R9",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R10",
+     "document_a": "partial",
+     "document_b": "partial"
+    }
+   ]
+  },
+  "before": {
+   "total": 39,
+   "requirements": 0.40625,
+   "keywords": 0.36363636363636365,
+   "missing_keywords": [
+    "Postman",
+    "API testi",
+    "Test otomasyonu",
+    "Selenium",
+    "ISTQB",
+    "Jira",
+    "Scrum"
+   ]
+  },
+  "after": {
+   "total": 44,
+   "requirements": 0.46875,
+   "keywords": 0.36363636363636365,
+   "missing_keywords": [
+    "Postman",
+    "API testi",
+    "Test otomasyonu",
+    "Selenium",
+    "ISTQB",
+    "Jira",
+    "Scrum"
+   ]
+  },
+  "ats_before": {
+   "total": 90,
+   "checks": [
+    {
+     "label": "E-posta okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "E-posta adresini düz metin yaz."
+    },
+    {
+     "label": "Telefon okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Telefonu düz metin yaz."
+    },
+    {
+     "label": "Standart başlık: Deneyim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Deneyim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Eğitim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Eğitim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Beceriler",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Beceriler\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Özet",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Ayrı satırda \"Özet\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Tek sütun, tablo ve görsel yok",
+     "value": 1.0,
+     "weight": 20,
+     "tip": "Bulunan: . Bunlar okuma sırasını bozabilir."
+    },
+    {
+     "label": "Tarihler okunuyor",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yılları dört haneli yaz (2024 - 2025)."
+    },
+    {
+     "label": "Madde işaretleri",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Görevleri maddeler hâlinde yaz."
+    },
+    {
+     "label": "Bozuk karakter yok",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yaygın bir yazı tipi kullan."
+    },
+    {
+     "label": "Uygun uzunluk",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "233 kelime. 100-1000 arası önerilir."
+    },
+    {
+     "label": "İlan terimleri CV'nin üst kısmında",
+     "value": 0.25,
+     "weight": 15,
+     "tip": "Daha yukarıda geçmesi iyi olur: SQL, Python, Java"
+    }
+   ]
+  },
+  "ats_after": {
+   "total": 100,
+   "checks": [
+    {
+     "label": "E-posta okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "E-posta adresini düz metin yaz."
+    },
+    {
+     "label": "Telefon okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Telefonu düz metin yaz."
+    },
+    {
+     "label": "Standart başlık: Deneyim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Deneyim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Eğitim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Eğitim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Beceriler",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Beceriler\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Özet",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Ayrı satırda \"Özet\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Tek sütun, tablo ve görsel yok",
+     "value": 1.0,
+     "weight": 20,
+     "tip": "Bulunan: . Bunlar okuma sırasını bozabilir."
+    },
+    {
+     "label": "Tarihler okunuyor",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yılları dört haneli yaz (2024 - 2025)."
+    },
+    {
+     "label": "Madde işaretleri",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Görevleri maddeler hâlinde yaz."
+    },
+    {
+     "label": "Bozuk karakter yok",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yaygın bir yazı tipi kullan."
+    },
+    {
+     "label": "Uygun uzunluk",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "229 kelime. 100-1000 arası önerilir."
+    },
+    {
+     "label": "İlan terimleri CV'nin üst kısmında",
+     "value": 1.0,
+     "weight": 15,
+     "tip": "Daha yukarıda geçmesi iyi olur: "
+    }
+   ]
+  },
+  "seconds": 28.659150999999838,
+  "steps": {
+   "İlan analiz ediliyor": 1.3615461999997933,
+   "CV ve ön yazı yazılıyor": 6.1879683999995905,
+   "Doğruluk kontrol ediliyor": 15.586553699999968,
+   "Uyum puanı hesaplanıyor": 5.361940300000242
+  },
+  "usage": {
+   "input_tokens": 5734,
+   "output_tokens": 8097,
+   "calls": 4,
+   "waited": 29.0
+  }
+ }
+}

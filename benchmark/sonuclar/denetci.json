@@ -1,0 +1,14 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "uydurma": [
+  8,
+  8
+ ],
+ "abarti": [
+  8,
+  8
+ ],
+ "kacan": [],
+ "dogru_satir": 44,
+ "yanlis_alarm": []
+}

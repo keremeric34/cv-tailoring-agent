@@ -1,0 +1,430 @@
+{
+ "name": "02_veri_analisti",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-21",
+ "job": "Veri Analisti (Yeni Mezun) - Farazi Market Zinciri, İstanbul\n\nSatış ve stok verilerinden içgörü üreterek kategori ekiplerine destek olacak bir veri analisti arıyoruz.\n\nİş tanımı: Haftalık satış raporlarının hazırlanması, veri temizleme, yönetim için gösterge panelleri oluşturulması.\n\nBeklentilerimiz:\n- Mühendislik, istatistik veya ilgili bir bölümden mezun\n- İyi derecede SQL\n- İleri düzey Excel\n- Python ile veri analizi (pandas)\n- Power BI veya Tableau ile raporlama deneyimi\n- Temel istatistik bilgisi\n- Güçlü iletişim ve sunum becerisi\n\nPerakende sektöründe staj deneyimi tercih sebebidir.",
+ "result": {
+  "original": "Deniz Örnek\nYazılım Mühendisliği Öğrencisi\ndeniz.ornek@example.com | +90 555 000 00 00 | İzmir | github.com/example-deniz\nÖzet\nWeb uygulamaları ve veri analiziyle ilgilenen 4. sınıf yazılım mühendisliği öğrencisi. İki staj ve üç ders\nprojesi tamamladı.\nEğitim\nÖrnek Üniversitesi, Yazılım Mühendisliği (Lisans)\n2022 - 2027 (beklenen)\n• Genel not ortalaması: 3.21 / 4.00\n• İlgili dersler: Veri Yapıları, Veritabanı Sistemleri, Yazılım Testi, İstatistik\nDeneyim\nYazılım Stajyeri, Kurgu Teknoloji A.Ş.\nHaziran 2025 - Ağustos 2025, İzmir\n• Flask ile geliştirilen stok takip uygulamasına 6 REST API uç noktası ekledi\n• PostgreSQL sorgularını düzenleyerek bir raporun süresini 12 saniyeden 4 saniyeye indirdi\n• pytest ile 35 birim testi yazdı\n• Ekip içinde Git ve kod inceleme sürecine katıldı\nVeri Analizi Stajyeri, Hayali Perakende Ltd.\nTemmuz 2024 - Ağustos 2024, İzmir\n• Haftalık satış verilerini Excel ve Python (pandas) ile temizledi\n• Mağaza bazlı satış raporlarının hazırlanmasına destek verdi\nProjeler\nKampüs Etkinlik Uygulaması\n2025\n• React ve Flask ile 4 kişilik ekipte geliştirildi; ön yüzün etkinlik sayfalarını yaptı\nEv Fiyatı Tahmini\n2025\n• scikit-learn ile regresyon modeli kurdu, sonuçları matplotlib ile görselleştirdi\nKütüphane Otomasyonu\n2024\n• Java ve MySQL ile masaüstü uygulaması geliştirdi\nBeceriler\n• Programlama: Python (iyi), JavaScript (orta), Java (temel), SQL (orta)\n• Araçlar: Git, Linux (temel), Excel, Figma (temel)\n• Diller: Türkçe (ana dil), İngilizce (B2)\nGönüllülük\nEtkinlik Sorumlusu, Örnek Üniversitesi Yazılım Kulübü\n2023 - 2025\n• 5 atölyenin planlanmasında ve duyurusunda görev aldı",
+  "analysis": {
+   "title": "Veri Analisti (Yeni Mezun)",
+   "company": "Farazi Market Zinciri",
+   "language": "tr",
+   "summary": "Farazi Market Zinciri için satış ve stok verilerini analiz edecek, raporlama ve gösterge panelleri oluşturacak yeni mezun bir veri analisti aranmaktadır.",
+   "requirements": [
+    {
+     "text": "Mühendislik, istatistik veya ilgili bir bölümden mezun olmak",
+     "importance": "must"
+    },
+    {
+     "text": "İyi derecede SQL bilmek",
+     "importance": "must"
+    },
+    {
+     "text": "İleri düzey Excel bilgisine sahip olmak",
+     "importance": "must"
+    },
+    {
+     "text": "Python ile veri analizi (pandas) yapabilmek",
+     "importance": "must"
+    },
+    {
+     "text": "Power BI veya Tableau ile raporlama deneyimine sahip olmak",
+     "importance": "must"
+    },
+    {
+     "text": "Temel istatistik bilgisine sahip olmak",
+     "importance": "must"
+    },
+    {
+     "text": "Güçlü iletişim ve sunum becerisine sahip olmak",
+     "importance": "must"
+    },
+    {
+     "text": "Perakende sektöründe staj deneyimi bulunmak",
+     "importance": "nice"
+    }
+   ],
+   "keywords": [
+    "SQL",
+    "Excel",
+    "Python",
+    "pandas",
+    "Power BI",
+    "Tableau",
+    "veri analizi",
+    "istatistik",
+    "veri temizleme",
+    "gösterge paneli",
+    "raporlama"
+   ]
+  },
+  "draft": {
+   "cv": {
+    "full_name": "Deniz Örnek",
+    "contact": [
+     "deniz.ornek@example.com",
+     "+90 555 000 00 00",
+     "İzmir",
+     "github.com/example-deniz"
+    ],
+    "headline": "Yazılım Mühendisliği Öğrencisi",
+    "summary": "Veri analizi ve perakende sektörü staj deneyimi bulunan 4. sınıf yazılım mühendisliği öğrencisi. Python (pandas) ve Excel ile veri temizleme ve raporlama çalışmaları gerçekleştirdi.",
+    "sections": [
+     {
+      "title": "Beceriler",
+      "entries": [
+       {
+        "heading": "",
+        "subheading": "",
+        "bullets": [
+         "Programlama: Python (iyi), JavaScript (orta), Java (temel), SQL (orta)",
+         "Araçlar: Git, Linux (temel), Excel, Figma (temel)",
+         "Diller: Türkçe (ana dil), İngilizce (B2)"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Deneyim",
+      "entries": [
+       {
+        "heading": "Veri Analizi Stajyeri, Hayali Perakende Ltd.",
+        "subheading": "Temmuz 2024 - Ağustos 2024, İzmir",
+        "bullets": [
+         "Haftalık satış verilerini Excel ve Python (pandas) ile temizledi",
+         "Mağaza bazlı satış raporlarının hazırlanmasına destek verdi"
+        ]
+       },
+       {
+        "heading": "Yazılım Stajyeri, Kurgu Teknoloji A.Ş.",
+        "subheading": "Haziran 2025 - Ağustos 2025, İzmir",
+        "bullets": [
+         "Flask ile geliştirilen stok takip uygulamasına 6 REST API uç noktası ekledi",
+         "PostgreSQL sorgularını düzenleyerek bir raporun süresini 12 saniyeden 4 saniyeye indirdi",
+         "pytest ile 35 birim testi yazdı",
+         "Ekip içinde Git ve kod inceleme sürecine katıldı"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Eğitim",
+      "entries": [
+       {
+        "heading": "Örnek Üniversitesi, Yazılım Mühendisliği (Lisans)",
+        "subheading": "2022 - 2027 (beklenen)",
+        "bullets": [
+         "Genel not ortalaması: 3.21 / 4.00",
+         "İlgili dersler: Veri Yapıları, Veritabanı Sistemleri, Yazılım Testi, İstatistik"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Projeler",
+      "entries": [
+       {
+        "heading": "Ev Fiyatı Tahmini",
+        "subheading": "2025",
+        "bullets": [
+         "scikit-learn ile regresyon modeli kurdu, sonuçları matplotlib ile görselleştirdi"
+        ]
+       },
+       {
+        "heading": "Kampüs Etkinlik Uygulaması",
+        "subheading": "2025",
+        "bullets": [
+         "React ve Flask ile 4 kişilik ekipte geliştirildi; ön yüzün etkinlik sayfalarını yaptı"
+        ]
+       },
+       {
+        "heading": "Kütüphane Otomasyonu",
+        "subheading": "2024",
+        "bullets": [
+         "Java ve MySQL ile masaüstü uygulaması geliştirdi"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Gönüllülük",
+      "entries": [
+       {
+        "heading": "Etkinlik Sorumlusu, Örnek Üniversitesi Yazılım Kulübü",
+        "subheading": "2023 - 2025",
+        "bullets": [
+         "5 atölyenin planlanmasında ve duyurusunda görev aldı"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "cover_letter": [
+    "Sayın Yetkili,",
+    "Farazi Market Zinciri bünyesindeki Veri Analisti (Yeni Mezun) pozisyonu için ilanınızı inceledim. Yazılım mühendisliği lisans eğitimim ve perakende sektöründe gerçekleştirdiğim veri analizi stajım ile bu pozisyona uygun olduğumu düşünüyorum.",
+    "Hayali Perakende Ltd. şirketindeki stajım süresince haftalık satış verilerini Excel ve Python (pandas) kullanarak temizledim ve mağaza bazlı satış raporlarının hazırlanmasına destek oldum. Ayrıca Örnek Üniversitesi'ndeki eğitimim kapsamında aldığım İstatistik ve Veritabanı Sistemleri dersleri ile SQL ve veri analitiği konularında pratik kazandım. Kurgu Teknoloji A.Ş.'deki stajımda ise PostgreSQL sorgularını optimize ederek performans iyileştirmeleri gerçekleştirdim.",
+    "Satış ve stok verilerinden içgörü üretme çalışmalarınıza katkı sağlamak amacıyla ekibinizde yer almayı istiyor, başvurumu değerlendirmenize sunuyorum.",
+    "Saygılarımla,",
+    "Deniz Örnek"
+   ],
+   "changes": [
+    "Özet kısmındaki veri temizleme araçları orijinal CV ile uyumlu olacak şekilde düzenlendi ve SQL ifadesi rapordan çıkarıldı.",
+    "Deneyim bölümünde perakende sektörü stajı üst sıraya taşındı.",
+    "Beceriler bölümü ve proje detayları orijinal bilgiler korunarak ATS uyumlu formata getirildi."
+   ]
+  },
+  "first_issues": [
+   {
+    "line_id": "C7",
+    "text": "Veri analizi ve perakende sektörü staj deneyimi bulunan 4. sınıf yazılım mühendisliği öğrencisi. Python (pandas), SQL ve Excel ile veri temizleme ve raporlama çalışmaları gerçekleştirdi.",
+    "kind": "exaggerated",
+    "explanation": "Orijinal CV'de SQL becerisi yer almaktadır ancak perakende stajındaki veri temizleme ve raporlama işlerinde SQL kullanıldığı belirtilmemiştir."
+   }
+  ],
+  "issues": [
+   {
+    "line_id": "M3",
+    "text": "Hayali Perakende Ltd. şirketindeki stajım süresince haftalık satış verilerini Excel ve Python (pandas) kullanarak temizledim ve mağaza bazlı satış raporlarının hazırlanmasına destek oldum. Ayrıca Örnek Üniversitesi'ndeki eğitimim kapsamında aldığım İstatistik ve Veritabanı Sistemleri dersleri ile SQL ve veri analitiği konularında pratik kazandım. Kurgu Teknoloji A.Ş.'deki stajımda ise PostgreSQL sorgularını optimize ederek performans iyileştirmeleri gerçekleştirdim.",
+    "kind": "exaggerated",
+    "explanation": "Dersler kapsamında veri analitiği alanında pratik kazanıldığına dair orijinal CV'de bir ibare bulunmamaktadır."
+   }
+  ],
+  "weak_evidence": [],
+  "matches": {
+   "matches": [
+    {
+     "requirement_id": "R1",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R2",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R3",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R4",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R5",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R6",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R7",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R8",
+     "document_a": "met",
+     "document_b": "met"
+    }
+   ]
+  },
+  "before": {
+   "total": 68,
+   "requirements": 0.7333333333333333,
+   "keywords": 0.5454545454545454,
+   "missing_keywords": [
+    "Power BI",
+    "Tableau",
+    "veri temizleme",
+    "gösterge paneli",
+    "raporlama"
+   ]
+  },
+  "after": {
+   "total": 73,
+   "requirements": 0.7333333333333333,
+   "keywords": 0.7272727272727273,
+   "missing_keywords": [
+    "Power BI",
+    "Tableau",
+    "gösterge paneli"
+   ]
+  },
+  "ats_before": {
+   "total": 91,
+   "checks": [
+    {
+     "label": "E-posta okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "E-posta adresini düz metin yaz."
+    },
+    {
+     "label": "Telefon okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Telefonu düz metin yaz."
+    },
+    {
+     "label": "Standart başlık: Deneyim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Deneyim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Eğitim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Eğitim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Beceriler",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Beceriler\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Özet",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Ayrı satırda \"Özet\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Tek sütun, tablo ve görsel yok",
+     "value": 1.0,
+     "weight": 20,
+     "tip": "Bulunan: . Bunlar okuma sırasını bozabilir."
+    },
+    {
+     "label": "Tarihler okunuyor",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yılları dört haneli yaz (2024 - 2025)."
+    },
+    {
+     "label": "Madde işaretleri",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Görevleri maddeler hâlinde yaz."
+    },
+    {
+     "label": "Bozuk karakter yok",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yaygın bir yazı tipi kullan."
+    },
+    {
+     "label": "Uygun uzunluk",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "233 kelime. 100-1000 arası önerilir."
+    },
+    {
+     "label": "İlan terimleri CV'nin üst kısmında",
+     "value": 0.33333333333333337,
+     "weight": 15,
+     "tip": "Daha yukarıda geçmesi iyi olur: SQL, Excel, Python, pandas"
+    }
+   ]
+  },
+  "ats_after": {
+   "total": 98,
+   "checks": [
+    {
+     "label": "E-posta okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "E-posta adresini düz metin yaz."
+    },
+    {
+     "label": "Telefon okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Telefonu düz metin yaz."
+    },
+    {
+     "label": "Standart başlık: Deneyim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Deneyim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Eğitim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Eğitim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Beceriler",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Beceriler\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Özet",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Ayrı satırda \"Özet\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Tek sütun, tablo ve görsel yok",
+     "value": 1.0,
+     "weight": 20,
+     "tip": "Bulunan: . Bunlar okuma sırasını bozabilir."
+    },
+    {
+     "label": "Tarihler okunuyor",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yılları dört haneli yaz (2024 - 2025)."
+    },
+    {
+     "label": "Madde işaretleri",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Görevleri maddeler hâlinde yaz."
+    },
+    {
+     "label": "Bozuk karakter yok",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yaygın bir yazı tipi kullan."
+    },
+    {
+     "label": "Uygun uzunluk",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "239 kelime. 100-1000 arası önerilir."
+    },
+    {
+     "label": "İlan terimleri CV'nin üst kısmında",
+     "value": 0.875,
+     "weight": 15,
+     "tip": "Daha yukarıda geçmesi iyi olur: istatistik"
+    }
+   ]
+  },
+  "seconds": 62.95699849999983,
+  "steps": {
+   "İlan analiz ediliyor": 3.343423399999665,
+   "CV ve ön yazı yazılıyor": 3.1696160999999847,
+   "Doğruluk kontrol ediliyor": 18.186504799999966,
+   "Bulunan sorunlar düzeltiliyor": 4.834319099999448,
+   "Düzeltme kontrol ediliyor": 30.6200661999992,
+   "Uyum puanı hesaplanıyor": 2.669919099999788
+  },
+  "usage": {
+   "input_tokens": 10613,
+   "output_tokens": 20613,
+   "calls": 6,
+   "waited": 21.0
+  }
+ }
+}

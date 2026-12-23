@@ -1,0 +1,15 @@
+# Gizli bilgiler
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Kişisel veriler (başvuru listesi)
+data/*
+!data/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

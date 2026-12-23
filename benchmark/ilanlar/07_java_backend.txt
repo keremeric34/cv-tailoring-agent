@@ -1,0 +1,17 @@
+Java Yazılım Geliştirici - Varsayım Telekom, İstanbul (ofisten)
+
+Faturalama sistemlerimizi geliştirecek, en az 2 yıl deneyimli Java geliştirici arıyoruz.
+
+Zorunlu nitelikler:
+- Java ile en az 2 yıl profesyonel deneyim
+- Spring Boot ve Hibernate deneyimi
+- Mikroservis mimarisi bilgisi
+- Oracle veya MySQL veritabanı deneyimi
+- RESTful servis geliştirme
+- Git kullanımı
+
+Tercih edilen nitelikler:
+- Kafka
+- Kubernetes ve Docker
+- CI/CD araçları (Jenkins, GitLab CI)
+- Telekom sektörü deneyimi

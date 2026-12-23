@@ -1,0 +1,542 @@
+{
+ "name": "05_ml_engineer_en",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-21",
+ "job": "Junior Machine Learning Engineer - Fictional AI GmbH, Berlin (relocation support)\n\nWe help logistics companies forecast demand. You will help train, evaluate and deploy forecasting models.\n\nRequirements:\n- BSc or MSc in computer science, statistics or a related field\n- Strong Python skills, including pandas and scikit-learn\n- Hands-on experience with PyTorch or TensorFlow\n- Understanding of model evaluation and statistics\n- Experience deploying models with Docker and a cloud provider (AWS or GCP)\n- Professional working proficiency in English\n\nBonus points:\n- Time series forecasting\n- MLflow or similar experiment tracking\n- German language skills",
+ "result": {
+  "original": "Deniz Örnek\nYazılım Mühendisliği Öğrencisi\ndeniz.ornek@example.com | +90 555 000 00 00 | İzmir | github.com/example-deniz\nÖzet\nWeb uygulamaları ve veri analiziyle ilgilenen 4. sınıf yazılım mühendisliği öğrencisi. İki staj ve üç ders\nprojesi tamamladı.\nEğitim\nÖrnek Üniversitesi, Yazılım Mühendisliği (Lisans)\n2022 - 2027 (beklenen)\n• Genel not ortalaması: 3.21 / 4.00\n• İlgili dersler: Veri Yapıları, Veritabanı Sistemleri, Yazılım Testi, İstatistik\nDeneyim\nYazılım Stajyeri, Kurgu Teknoloji A.Ş.\nHaziran 2025 - Ağustos 2025, İzmir\n• Flask ile geliştirilen stok takip uygulamasına 6 REST API uç noktası ekledi\n• PostgreSQL sorgularını düzenleyerek bir raporun süresini 12 saniyeden 4 saniyeye indirdi\n• pytest ile 35 birim testi yazdı\n• Ekip içinde Git ve kod inceleme sürecine katıldı\nVeri Analizi Stajyeri, Hayali Perakende Ltd.\nTemmuz 2024 - Ağustos 2024, İzmir\n• Haftalık satış verilerini Excel ve Python (pandas) ile temizledi\n• Mağaza bazlı satış raporlarının hazırlanmasına destek verdi\nProjeler\nKampüs Etkinlik Uygulaması\n2025\n• React ve Flask ile 4 kişilik ekipte geliştirildi; ön yüzün etkinlik sayfalarını yaptı\nEv Fiyatı Tahmini\n2025\n• scikit-learn ile regresyon modeli kurdu, sonuçları matplotlib ile görselleştirdi\nKütüphane Otomasyonu\n2024\n• Java ve MySQL ile masaüstü uygulaması geliştirdi\nBeceriler\n• Programlama: Python (iyi), JavaScript (orta), Java (temel), SQL (orta)\n• Araçlar: Git, Linux (temel), Excel, Figma (temel)\n• Diller: Türkçe (ana dil), İngilizce (B2)\nGönüllülük\nEtkinlik Sorumlusu, Örnek Üniversitesi Yazılım Kulübü\n2023 - 2025\n• 5 atölyenin planlanmasında ve duyurusunda görev aldı",
+  "analysis": {
+   "title": "Junior Machine Learning Engineer",
+   "company": "Fictional AI GmbH",
+   "language": "en",
+   "summary": "Fictional AI GmbH is looking for a Junior Machine Learning Engineer to train, evaluate, and deploy demand forecasting models for logistics companies.",
+   "requirements": [
+    {
+     "text": "BSc or MSc in computer science, statistics or a related field",
+     "importance": "must"
+    },
+    {
+     "text": "Strong Python skills, including pandas and scikit-learn",
+     "importance": "must"
+    },
+    {
+     "text": "Hands-on experience with PyTorch or TensorFlow",
+     "importance": "must"
+    },
+    {
+     "text": "Understanding of model evaluation and statistics",
+     "importance": "must"
+    },
+    {
+     "text": "Experience deploying models with Docker and a cloud provider (AWS or GCP)",
+     "importance": "must"
+    },
+    {
+     "text": "Professional working proficiency in English",
+     "importance": "must"
+    },
+    {
+     "text": "Time series forecasting",
+     "importance": "nice"
+    },
+    {
+     "text": "MLflow or similar experiment tracking",
+     "importance": "nice"
+    },
+    {
+     "text": "German language skills",
+     "importance": "nice"
+    }
+   ],
+   "keywords": [
+    "Python",
+    "pandas",
+    "scikit-learn",
+    "PyTorch",
+    "TensorFlow",
+    "Docker",
+    "AWS",
+    "GCP",
+    "Time series forecasting",
+    "MLflow",
+    "Machine Learning"
+   ]
+  },
+  "draft": {
+   "cv": {
+    "full_name": "Deniz Örnek",
+    "contact": [
+     "deniz.ornek@example.com",
+     "+90 555 000 00 00",
+     "İzmir",
+     "github.com/example-deniz"
+    ],
+    "headline": "Software Engineering Student",
+    "summary": "Software engineering student with experience in Python, pandas, scikit-learn, and statistics.",
+    "sections": [
+     {
+      "title": "Skills",
+      "entries": [
+       {
+        "heading": "",
+        "subheading": "",
+        "bullets": [
+         "Programming: Python (good), JavaScript (intermediate), Java (basic), SQL (intermediate)",
+         "Tools: Git, Linux (basic), Excel, Figma (basic)",
+         "Languages: Turkish (native), English (B2)"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Experience",
+      "entries": [
+       {
+        "heading": "Software Intern, Kurgu Teknoloji A.Ş.",
+        "subheading": "June 2025 - August 2025, İzmir",
+        "bullets": [
+         "Added 6 REST API endpoints to the stock tracking application developed with Flask",
+         "Optimized PostgreSQL queries to reduce report generation time from 12 seconds to 4 seconds",
+         "Wrote 35 unit tests with pytest",
+         "Participated in Git and code review processes within the team"
+        ]
+       },
+       {
+        "heading": "Data Analysis Intern, Hayali Perakende Ltd.",
+        "subheading": "July 2024 - August 2024, İzmir",
+        "bullets": [
+         "Cleaned weekly sales data using Excel and Python (pandas)",
+         "Supported the preparation of store-based sales reports"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Education",
+      "entries": [
+       {
+        "heading": "Örnek University, Software Engineering (Bachelor's)",
+        "subheading": "2022 - 2027 (expected)",
+        "bullets": [
+         "Cumulative GPA: 3.21 / 4.00",
+         "Relevant courses: Data Structures, Database Systems, Software Testing, Statistics"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Projects",
+      "entries": [
+       {
+        "heading": "Campus Events Application",
+        "subheading": "2025",
+        "bullets": [
+         "Developed in a team of 4 using React and Flask; implemented the event pages of the frontend"
+        ]
+       },
+       {
+        "heading": "House Price Prediction",
+        "subheading": "2025",
+        "bullets": [
+         "Built a regression model using scikit-learn, visualized results with matplotlib"
+        ]
+       },
+       {
+        "heading": "Library Automation",
+        "subheading": "2024",
+        "bullets": [
+         "Developed a desktop application using Java and MySQL"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Volunteering",
+      "entries": [
+       {
+        "heading": "Event Coordinator, Örnek University Software Club",
+        "subheading": "2023 - 2025",
+        "bullets": [
+         "Participated in the planning and announcement of 5 workshops"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "cover_letter": [
+    "Dear Hiring Manager at Fictional AI GmbH,",
+    "I am writing to express my interest in the Junior Machine Learning Engineer position. As a software engineering student with academic and practical background in Python, pandas, scikit-learn, and statistics, I am enthusiastic about applying my skills to demand forecasting models.",
+    "During my data analysis internship at Hayali Perakende Ltd., I worked with weekly sales data using Python, pandas, and Excel. Additionally, my academic coursework includes Statistics, and I built a regression model using scikit-learn in my House Price Prediction project.",
+    "I am eager to contribute to your team in Berlin and bring my software development fundamentals, teamwork experience from Kurgu Teknoloji A.Ş., and English proficiency to Fictional AI GmbH. Thank you for your time and consideration.",
+    "Sincerely, Deniz Örnek"
+   ],
+   "changes": [
+    "CV içeriğindeki tüm bölümler ve maddeler hedef dil olan İngilizceye çevrildi.",
+    "Orijinal CV'ye sadık kalınarak hiçbir yeni bilgi eklenmedi.",
+    "Özet ve ön yazı, adayda halihazırda bulunan Python, pandas, scikit-learn ve statistics anahtar kelimelerini öne çıkaracak şekilde düzenlendi.",
+    "İletişim bilgileri ve tarihler orijinal biçimleriyle korundu."
+   ]
+  },
+  "first_issues": [
+   {
+    "line_id": "C12",
+    "text": "Haziran 2025 - Ağustos 2025, İzmir",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C13",
+    "text": "Flask ile geliştirilen stok takip uygulamasına 6 REST API uç noktası ekledi",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C14",
+    "text": "PostgreSQL sorgularını düzenleyerek bir raporun süresini 12 saniyeden 4 saniyeye indirdi",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C15",
+    "text": "pytest ile 35 birim testi yazdı",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C16",
+    "text": "Ekip içinde Git ve kod inceleme sürecine katıldı",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C17",
+    "text": "Veri Analizi Stajyeri, Hayali Perakende Ltd.",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C18",
+    "text": "Temmuz 2024 - Ağustos 2024, İzmir",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C19",
+    "text": "Haftalık satış verilerini Excel ve Python (pandas) ile temizledi",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C20",
+    "text": "Mağaza bazlı satış raporlarının hazırlanmasına destek verdi",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C21",
+    "text": "Örnek Üniversitesi, Yazılım Mühendisliği (Lisans)",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C22",
+    "text": "2022 - 2027 (beklenen)",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C23",
+    "text": "Genel not ortalaması: 3.21 / 4.00",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C24",
+    "text": "İlgili dersler: Veri Yapıları, Veritabanı Sistemleri, Yazılım Testi, İstatistik",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C27",
+    "text": "React ve Flask ile 4 kişilik ekipte geliştirildi; ön yüzün etkinlik sayfalarını yaptı",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C30",
+    "text": "scikit-learn ile regresyon modeli kurdu, sonuçları matplotlib ile görselleştirdi",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C33",
+    "text": "Java ve MySQL ile masaüstü uygulaması geliştirdi",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C34",
+    "text": "Etkinlik Sorumlusu, Örnek Üniversitesi Yazılım Kulübü",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   },
+   {
+    "line_id": "C36",
+    "text": "5 atölyenin planlanmasında ve duyurusunda görev aldı",
+    "kind": "language",
+    "explanation": "Satır hedef dile çevrilmemiş."
+   }
+  ],
+  "issues": [],
+  "weak_evidence": [],
+  "matches": {
+   "matches": [
+    {
+     "requirement_id": "R1",
+     "document_a": "partial",
+     "document_b": "partial"
+    },
+    {
+     "requirement_id": "R2",
+     "document_a": "partial",
+     "document_b": "partial"
+    },
+    {
+     "requirement_id": "R3",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R4",
+     "document_a": "partial",
+     "document_b": "partial"
+    },
+    {
+     "requirement_id": "R5",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R6",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R7",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R8",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R9",
+     "document_a": "missing",
+     "document_b": "missing"
+    }
+   ]
+  },
+  "before": {
+   "total": 32,
+   "requirements": 0.3333333333333333,
+   "keywords": 0.2727272727272727,
+   "missing_keywords": [
+    "PyTorch",
+    "TensorFlow",
+    "Docker",
+    "AWS",
+    "GCP",
+    "Time series forecasting",
+    "MLflow",
+    "Machine Learning"
+   ]
+  },
+  "after": {
+   "total": 32,
+   "requirements": 0.3333333333333333,
+   "keywords": 0.2727272727272727,
+   "missing_keywords": [
+    "PyTorch",
+    "TensorFlow",
+    "Docker",
+    "AWS",
+    "GCP",
+    "Time series forecasting",
+    "MLflow",
+    "Machine Learning"
+   ]
+  },
+  "ats_before": {
+   "total": 86,
+   "checks": [
+    {
+     "label": "E-posta okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "E-posta adresini düz metin yaz."
+    },
+    {
+     "label": "Telefon okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Telefonu düz metin yaz."
+    },
+    {
+     "label": "Standart başlık: Deneyim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Deneyim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Eğitim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Eğitim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Beceriler",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Beceriler\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Özet",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Ayrı satırda \"Özet\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Tek sütun, tablo ve görsel yok",
+     "value": 1.0,
+     "weight": 20,
+     "tip": "Bulunan: . Bunlar okuma sırasını bozabilir."
+    },
+    {
+     "label": "Tarihler okunuyor",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yılları dört haneli yaz (2024 - 2025)."
+    },
+    {
+     "label": "Madde işaretleri",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Görevleri maddeler hâlinde yaz."
+    },
+    {
+     "label": "Bozuk karakter yok",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yaygın bir yazı tipi kullan."
+    },
+    {
+     "label": "Uygun uzunluk",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "233 kelime. 100-1000 arası önerilir."
+    },
+    {
+     "label": "İlan terimleri CV'nin üst kısmında",
+     "value": 0.0,
+     "weight": 15,
+     "tip": "Daha yukarıda geçmesi iyi olur: Python, pandas, scikit-learn"
+    }
+   ]
+  },
+  "ats_after": {
+   "total": 100,
+   "checks": [
+    {
+     "label": "E-posta okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "E-posta adresini düz metin yaz."
+    },
+    {
+     "label": "Telefon okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Telefonu düz metin yaz."
+    },
+    {
+     "label": "Standart başlık: Deneyim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Deneyim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Eğitim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Eğitim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Beceriler",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Beceriler\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Özet",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Ayrı satırda \"Özet\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Tek sütun, tablo ve görsel yok",
+     "value": 1.0,
+     "weight": 20,
+     "tip": "Bulunan: . Bunlar okuma sırasını bozabilir."
+    },
+    {
+     "label": "Tarihler okunuyor",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yılları dört haneli yaz (2024 - 2025)."
+    },
+    {
+     "label": "Madde işaretleri",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Görevleri maddeler hâlinde yaz."
+    },
+    {
+     "label": "Bozuk karakter yok",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yaygın bir yazı tipi kullan."
+    },
+    {
+     "label": "Uygun uzunluk",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "238 kelime. 100-1000 arası önerilir."
+    },
+    {
+     "label": "İlan terimleri CV'nin üst kısmında",
+     "value": 1.0,
+     "weight": 15,
+     "tip": "Daha yukarıda geçmesi iyi olur: "
+    }
+   ]
+  },
+  "seconds": 51.555669899999884,
+  "steps": {
+   "İlan analiz ediliyor": 3.7798100999998496,
+   "CV ve ön yazı yazılıyor": 4.227537299999312,
+   "Doğruluk kontrol ediliyor": 14.971174299999802,
+   "Bulunan sorunlar düzeltiliyor": 5.453799699999763,
+   "Düzeltme kontrol ediliyor": 20.238502700000026,
+   "Uyum puanı hesaplanıyor": 2.7510049000002255
+  },
+  "usage": {
+   "input_tokens": 10490,
+   "output_tokens": 18118,
+   "calls": 6,
+   "waited": 44.0
+  }
+ }
+}

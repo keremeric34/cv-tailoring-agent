@@ -1,0 +1,18 @@
+Junior Python Backend Geliştirici - Deneme Yazılım A.Ş. (İzmir, hibrit)
+
+E-ticaret altyapımızı geliştiren 6 kişilik ekibimize yeni mezun ya da son sınıf öğrencisi bir arkadaş arıyoruz.
+
+Aranan nitelikler:
+- Bilgisayar veya Yazılım Mühendisliği bölümlerinden mezun ya da son sınıf öğrencisi
+- Python bilgisi, Flask veya Django deneyimi
+- REST API geliştirme deneyimi
+- PostgreSQL veya benzeri ilişkisel veritabanı ve SQL bilgisi
+- Git ile ekip çalışması
+- Birim testi yazma alışkanlığı
+
+Tercih sebebi:
+- Docker bilgisi
+- Redis veya mesaj kuyruğu deneyimi
+- Teknik İngilizce okuyabilme
+
+Yemek kartı, özel sağlık sigortası ve esnek çalışma saatleri sunuyoruz.

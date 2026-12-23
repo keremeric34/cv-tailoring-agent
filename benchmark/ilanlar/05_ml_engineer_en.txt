@@ -1,0 +1,16 @@
+Junior Machine Learning Engineer - Fictional AI GmbH, Berlin (relocation support)
+
+We help logistics companies forecast demand. You will help train, evaluate and deploy forecasting models.
+
+Requirements:
+- BSc or MSc in computer science, statistics or a related field
+- Strong Python skills, including pandas and scikit-learn
+- Hands-on experience with PyTorch or TensorFlow
+- Understanding of model evaluation and statistics
+- Experience deploying models with Docker and a cloud provider (AWS or GCP)
+- Professional working proficiency in English
+
+Bonus points:
+- Time series forecasting
+- MLflow or similar experiment tracking
+- German language skills

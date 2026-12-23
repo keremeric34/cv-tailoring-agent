@@ -1,0 +1,20 @@
+Frontend Developer Intern - Placeholder Labs (Remote, Europe time zones)
+
+We build scheduling software for small clinics. You will join a product team of five and ship features to real users during a 6-month internship.
+
+What you will do:
+- Build user interfaces with React
+- Work with designers in Figma
+- Consume REST APIs written by the backend team
+
+What we look for:
+- Currently enrolled in a computer science or software engineering degree
+- Solid JavaScript, HTML and CSS
+- Some experience with React
+- Working knowledge of Git
+- English at B2 level or above
+
+Nice to have:
+- TypeScript
+- Experience with automated testing
+- Interest in accessibility

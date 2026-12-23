@@ -1,0 +1,17 @@
+Yazılım Test Uzmanı (Junior) - Kurmaca Bankacılık Teknolojileri, Ankara
+
+Mobil ve web bankacılık uygulamalarımızın kalitesinden sorumlu ekipte görev alacak test uzmanı arıyoruz.
+
+Genel nitelikler:
+- Üniversitelerin mühendislik bölümlerinden mezun veya mezun olmak üzere
+- Yazılım test süreçleri hakkında bilgi sahibi
+- Test senaryosu yazma ve raporlama
+- SQL ile veri doğrulama yapabilen
+- API testi konusunda bilgili (Postman)
+- Python veya Java ile test otomasyonuna ilgi duyan
+
+Tercihen:
+- Selenium deneyimi
+- ISTQB Foundation sertifikası
+- Jira kullanımı
+- Çevik (Scrum) ekip deneyimi

@@ -1,0 +1,463 @@
+{
+ "name": "07_java_backend",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-21",
+ "job": "Java Yazılım Geliştirici - Varsayım Telekom, İstanbul (ofisten)\n\nFaturalama sistemlerimizi geliştirecek, en az 2 yıl deneyimli Java geliştirici arıyoruz.\n\nZorunlu nitelikler:\n- Java ile en az 2 yıl profesyonel deneyim\n- Spring Boot ve Hibernate deneyimi\n- Mikroservis mimarisi bilgisi\n- Oracle veya MySQL veritabanı deneyimi\n- RESTful servis geliştirme\n- Git kullanımı\n\nTercih edilen nitelikler:\n- Kafka\n- Kubernetes ve Docker\n- CI/CD araçları (Jenkins, GitLab CI)\n- Telekom sektörü deneyimi",
+ "result": {
+  "original": "Deniz Örnek\nYazılım Mühendisliği Öğrencisi\ndeniz.ornek@example.com | +90 555 000 00 00 | İzmir | github.com/example-deniz\nÖzet\nWeb uygulamaları ve veri analiziyle ilgilenen 4. sınıf yazılım mühendisliği öğrencisi. İki staj ve üç ders\nprojesi tamamladı.\nEğitim\nÖrnek Üniversitesi, Yazılım Mühendisliği (Lisans)\n2022 - 2027 (beklenen)\n• Genel not ortalaması: 3.21 / 4.00\n• İlgili dersler: Veri Yapıları, Veritabanı Sistemleri, Yazılım Testi, İstatistik\nDeneyim\nYazılım Stajyeri, Kurgu Teknoloji A.Ş.\nHaziran 2025 - Ağustos 2025, İzmir\n• Flask ile geliştirilen stok takip uygulamasına 6 REST API uç noktası ekledi\n• PostgreSQL sorgularını düzenleyerek bir raporun süresini 12 saniyeden 4 saniyeye indirdi\n• pytest ile 35 birim testi yazdı\n• Ekip içinde Git ve kod inceleme sürecine katıldı\nVeri Analizi Stajyeri, Hayali Perakende Ltd.\nTemmuz 2024 - Ağustos 2024, İzmir\n• Haftalık satış verilerini Excel ve Python (pandas) ile temizledi\n• Mağaza bazlı satış raporlarının hazırlanmasına destek verdi\nProjeler\nKampüs Etkinlik Uygulaması\n2025\n• React ve Flask ile 4 kişilik ekipte geliştirildi; ön yüzün etkinlik sayfalarını yaptı\nEv Fiyatı Tahmini\n2025\n• scikit-learn ile regresyon modeli kurdu, sonuçları matplotlib ile görselleştirdi\nKütüphane Otomasyonu\n2024\n• Java ve MySQL ile masaüstü uygulaması geliştirdi\nBeceriler\n• Programlama: Python (iyi), JavaScript (orta), Java (temel), SQL (orta)\n• Araçlar: Git, Linux (temel), Excel, Figma (temel)\n• Diller: Türkçe (ana dil), İngilizce (B2)\nGönüllülük\nEtkinlik Sorumlusu, Örnek Üniversitesi Yazılım Kulübü\n2023 - 2025\n• 5 atölyenin planlanmasında ve duyurusunda görev aldı",
+  "analysis": {
+   "title": "Java Yazılım Geliştirici",
+   "company": "Varsayım Telekom",
+   "language": "tr",
+   "summary": "Varsayım Telekom bünyesinde faturalama sistemlerini geliştirmek üzere en az 2 yıl deneyimli Java geliştirici aranmaktadır.",
+   "requirements": [
+    {
+     "text": "Java ile en az 2 yıl profesyonel deneyim",
+     "importance": "must"
+    },
+    {
+     "text": "Spring Boot deneyimi",
+     "importance": "must"
+    },
+    {
+     "text": "Hibernate deneyimi",
+     "importance": "must"
+    },
+    {
+     "text": "Mikroservis mimarisi bilgisi",
+     "importance": "must"
+    },
+    {
+     "text": "Oracle veya MySQL veritabanı deneyimi",
+     "importance": "must"
+    },
+    {
+     "text": "RESTful servis geliştirme",
+     "importance": "must"
+    },
+    {
+     "text": "Git kullanımı",
+     "importance": "must"
+    },
+    {
+     "text": "Kafka deneyimi",
+     "importance": "nice"
+    },
+    {
+     "text": "Kubernetes ve Docker bilgisi",
+     "importance": "nice"
+    },
+    {
+     "text": "CI/CD araçları deneyimi",
+     "importance": "nice"
+    },
+    {
+     "text": "Telekom sektörü deneyimi",
+     "importance": "nice"
+    }
+   ],
+   "keywords": [
+    "Java",
+    "Spring Boot",
+    "Hibernate",
+    "Mikroservis",
+    "Oracle",
+    "MySQL",
+    "RESTful",
+    "Git",
+    "Kafka",
+    "Kubernetes",
+    "Docker",
+    "CI/CD",
+    "Jenkins",
+    "GitLab CI"
+   ]
+  },
+  "draft": {
+   "cv": {
+    "full_name": "Deniz Örnek",
+    "contact": [
+     "deniz.ornek@example.com",
+     "+90 555 000 00 00",
+     "İzmir",
+     "github.com/example-deniz"
+    ],
+    "headline": "Yazılım Mühendisliği Öğrencisi",
+    "summary": "Java, MySQL, Git ve REST API teknolojileriyle çalışmış, web uygulamaları ve veri analiziyle ilgilenen 4. sınıf yazılım mühendisliği öğrencisi.",
+    "sections": [
+     {
+      "title": "Beceriler",
+      "entries": [
+       {
+        "heading": "Programlama ve Araçlar",
+        "subheading": "",
+        "bullets": [
+         "Java (temel), Python (iyi), JavaScript (orta), SQL (orta)",
+         "Git, Linux (temel), Excel, Figma (temel)"
+        ]
+       },
+       {
+        "heading": "Diller",
+        "subheading": "",
+        "bullets": [
+         "Türkçe (ana dil), İngilizce (B2)"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Deneyim",
+      "entries": [
+       {
+        "heading": "Yazılım Stajyeri, Kurgu Teknoloji A.Ş.",
+        "subheading": "Haziran 2025 - Ağustos 2025, İzmir",
+        "bullets": [
+         "Flask ile geliştirilen stok takip uygulamasına 6 REST API uç noktası ekledi",
+         "PostgreSQL sorgularını düzenleyerek bir raporun süresini 12 saniyeden 4 saniyeye indirdi",
+         "pytest ile 35 birim testi yazdı",
+         "Ekip içinde Git ve kod inceleme sürecine katıldı"
+        ]
+       },
+       {
+        "heading": "Veri Analizi Stajyeri, Hayali Perakende Ltd.",
+        "subheading": "Temmuz 2024 - Ağustos 2024, İzmir",
+        "bullets": [
+         "Haftalık satış verilerini Excel ve Python (pandas) ile temizledi",
+         "Mağaza bazlı satış raporlarının hazırlanmasına destek verdi"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Eğitim",
+      "entries": [
+       {
+        "heading": "Örnek Üniversitesi, Yazılım Mühendisliği (Lisans)",
+        "subheading": "2022 - 2027 (beklenen)",
+        "bullets": [
+         "Genel not ortalaması: 3.21 / 4.00",
+         "İlgili dersler: Veri Yapıları, Veritabanı Sistemleri, Yazılım Testi, İstatistik"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Projeler",
+      "entries": [
+       {
+        "heading": "Kütüphane Otomasyonu",
+        "subheading": "2024",
+        "bullets": [
+         "Java ve MySQL ile masaüstü uygulaması geliştirdi"
+        ]
+       },
+       {
+        "heading": "Kampüs Etkinlik Uygulaması",
+        "subheading": "2025",
+        "bullets": [
+         "React ve Flask ile 4 kişilik ekipte geliştirildi; ön yüzün etkinlik sayfalarını yaptı"
+        ]
+       },
+       {
+        "heading": "Ev Fiyatı Tahmini",
+        "subheading": "2025",
+        "bullets": [
+         "scikit-learn ile regresyon modeli kurdu, sonuçları matplotlib ile görselleştirdi"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Gönüllülük",
+      "entries": [
+       {
+        "heading": "Etkinlik Sorumlusu, Örnek Üniversitesi Yazılım Kulübü",
+        "subheading": "2023 - 2025",
+        "bullets": [
+         "5 atölyenin planlanmasında ve duyurusunda görev aldı"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "cover_letter": [
+    "Sayın Yetkili,",
+    "Varsayım Telekom bünyesindeki Java Yazılım Geliştirici pozisyonu için başvurmaktan heyecan duyuyorum. Örnek Üniversitesi Yazılım Mühendisliği 4. sınıf öğrencisiyim ve eğitimim sürecinde edindiğim Java, MySQL ve Git gibi teknik becerilerimi bu pozisyona taşımayı hedefliyorum.",
+    "Kütüphane Otomasyonu projemde Java ve MySQL kullanarak masaüstü uygulaması geliştirdim. Ayrıca Kurgu Teknoloji A.Ş.'deki stajım süresince REST API uç noktaları, PostgreSQL ve Git süreçleriyle çalışma ve ekip içinde kod inceleme süreçlerine katılma fırsatı buldum.",
+    "Şirketinizin faturalama sistemlerine katkı sunmak ve teknik altyapınızı desteklemek için sabırsızlanıyorum. Başvurumu incelediğiniz için teşekkür ederim.",
+    "Saygılarımla,\nDeniz Örnek"
+   ],
+   "changes": [
+    "Beceriler ve projeler bölümünde ilanda yer alan Java, MySQL ve Git teknolojileri öne çıkarıldı.",
+    "Özet kısmı, orijinal CV'de bulunan Java, MySQL ve Git anahtar kelimeleriyle güncellendi.",
+    "Orijinal CV'nin dışına çıkılmadan, yalnızca mevcut deneyim ve projeler ilan odaklı olarak yeniden sıralandı."
+   ]
+  },
+  "first_issues": [],
+  "issues": [],
+  "weak_evidence": [],
+  "matches": {
+   "matches": [
+    {
+     "requirement_id": "R1",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R2",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R3",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R4",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R5",
+     "document_a": "partial",
+     "document_b": "partial"
+    },
+    {
+     "requirement_id": "R6",
+     "document_a": "partial",
+     "document_b": "partial"
+    },
+    {
+     "requirement_id": "R7",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R8",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R9",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R10",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R11",
+     "document_a": "missing",
+     "document_b": "missing"
+    }
+   ]
+  },
+  "before": {
+   "total": 22,
+   "requirements": 0.2222222222222222,
+   "keywords": 0.2142857142857143,
+   "missing_keywords": [
+    "Spring Boot",
+    "Hibernate",
+    "Mikroservis",
+    "Oracle",
+    "RESTful",
+    "Kafka",
+    "Kubernetes",
+    "Docker",
+    "CI/CD",
+    "Jenkins",
+    "GitLab CI"
+   ]
+  },
+  "after": {
+   "total": 22,
+   "requirements": 0.2222222222222222,
+   "keywords": 0.2142857142857143,
+   "missing_keywords": [
+    "Spring Boot",
+    "Hibernate",
+    "Mikroservis",
+    "Oracle",
+    "RESTful",
+    "Kafka",
+    "Kubernetes",
+    "Docker",
+    "CI/CD",
+    "Jenkins",
+    "GitLab CI"
+   ]
+  },
+  "ats_before": {
+   "total": 86,
+   "checks": [
+    {
+     "label": "E-posta okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "E-posta adresini düz metin yaz."
+    },
+    {
+     "label": "Telefon okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Telefonu düz metin yaz."
+    },
+    {
+     "label": "Standart başlık: Deneyim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Deneyim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Eğitim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Eğitim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Beceriler",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Beceriler\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Özet",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Ayrı satırda \"Özet\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Tek sütun, tablo ve görsel yok",
+     "value": 1.0,
+     "weight": 20,
+     "tip": "Bulunan: . Bunlar okuma sırasını bozabilir."
+    },
+    {
+     "label": "Tarihler okunuyor",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yılları dört haneli yaz (2024 - 2025)."
+    },
+    {
+     "label": "Madde işaretleri",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Görevleri maddeler hâlinde yaz."
+    },
+    {
+     "label": "Bozuk karakter yok",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yaygın bir yazı tipi kullan."
+    },
+    {
+     "label": "Uygun uzunluk",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "233 kelime. 100-1000 arası önerilir."
+    },
+    {
+     "label": "İlan terimleri CV'nin üst kısmında",
+     "value": 0.0,
+     "weight": 15,
+     "tip": "Daha yukarıda geçmesi iyi olur: Java, MySQL, Git"
+    }
+   ]
+  },
+  "ats_after": {
+   "total": 100,
+   "checks": [
+    {
+     "label": "E-posta okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "E-posta adresini düz metin yaz."
+    },
+    {
+     "label": "Telefon okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Telefonu düz metin yaz."
+    },
+    {
+     "label": "Standart başlık: Deneyim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Deneyim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Eğitim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Eğitim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Beceriler",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Beceriler\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Özet",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Ayrı satırda \"Özet\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Tek sütun, tablo ve görsel yok",
+     "value": 1.0,
+     "weight": 20,
+     "tip": "Bulunan: . Bunlar okuma sırasını bozabilir."
+    },
+    {
+     "label": "Tarihler okunuyor",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yılları dört haneli yaz (2024 - 2025)."
+    },
+    {
+     "label": "Madde işaretleri",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Görevleri maddeler hâlinde yaz."
+    },
+    {
+     "label": "Bozuk karakter yok",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yaygın bir yazı tipi kullan."
+    },
+    {
+     "label": "Uygun uzunluk",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "235 kelime. 100-1000 arası önerilir."
+    },
+    {
+     "label": "İlan terimleri CV'nin üst kısmında",
+     "value": 1.0,
+     "weight": 15,
+     "tip": "Daha yukarıda geçmesi iyi olur: "
+    }
+   ]
+  },
+  "seconds": 32.693568499999856,
+  "steps": {
+   "İlan analiz ediliyor": 3.1466644000001907,
+   "CV ve ön yazı yazılıyor": 10.164226099999723,
+   "Doğruluk kontrol ediliyor": 16.77492869999969,
+   "Uyum puanı hesaplanıyor": 2.4595374999998967
+  },
+  "usage": {
+   "input_tokens": 5707,
+   "output_tokens": 11792,
+   "calls": 4,
+   "waited": 17.0
+  }
+ }
+}

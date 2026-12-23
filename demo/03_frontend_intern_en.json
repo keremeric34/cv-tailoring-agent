@@ -1,0 +1,415 @@
+{
+ "name": "03_frontend_intern_en",
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-21",
+ "job": "Frontend Developer Intern - Placeholder Labs (Remote, Europe time zones)\n\nWe build scheduling software for small clinics. You will join a product team of five and ship features to real users during a 6-month internship.\n\nWhat you will do:\n- Build user interfaces with React\n- Work with designers in Figma\n- Consume REST APIs written by the backend team\n\nWhat we look for:\n- Currently enrolled in a computer science or software engineering degree\n- Solid JavaScript, HTML and CSS\n- Some experience with React\n- Working knowledge of Git\n- English at B2 level or above\n\nNice to have:\n- TypeScript\n- Experience with automated testing\n- Interest in accessibility",
+ "result": {
+  "original": "Deniz Örnek\nYazılım Mühendisliği Öğrencisi\ndeniz.ornek@example.com | +90 555 000 00 00 | İzmir | github.com/example-deniz\nÖzet\nWeb uygulamaları ve veri analiziyle ilgilenen 4. sınıf yazılım mühendisliği öğrencisi. İki staj ve üç ders\nprojesi tamamladı.\nEğitim\nÖrnek Üniversitesi, Yazılım Mühendisliği (Lisans)\n2022 - 2027 (beklenen)\n• Genel not ortalaması: 3.21 / 4.00\n• İlgili dersler: Veri Yapıları, Veritabanı Sistemleri, Yazılım Testi, İstatistik\nDeneyim\nYazılım Stajyeri, Kurgu Teknoloji A.Ş.\nHaziran 2025 - Ağustos 2025, İzmir\n• Flask ile geliştirilen stok takip uygulamasına 6 REST API uç noktası ekledi\n• PostgreSQL sorgularını düzenleyerek bir raporun süresini 12 saniyeden 4 saniyeye indirdi\n• pytest ile 35 birim testi yazdı\n• Ekip içinde Git ve kod inceleme sürecine katıldı\nVeri Analizi Stajyeri, Hayali Perakende Ltd.\nTemmuz 2024 - Ağustos 2024, İzmir\n• Haftalık satış verilerini Excel ve Python (pandas) ile temizledi\n• Mağaza bazlı satış raporlarının hazırlanmasına destek verdi\nProjeler\nKampüs Etkinlik Uygulaması\n2025\n• React ve Flask ile 4 kişilik ekipte geliştirildi; ön yüzün etkinlik sayfalarını yaptı\nEv Fiyatı Tahmini\n2025\n• scikit-learn ile regresyon modeli kurdu, sonuçları matplotlib ile görselleştirdi\nKütüphane Otomasyonu\n2024\n• Java ve MySQL ile masaüstü uygulaması geliştirdi\nBeceriler\n• Programlama: Python (iyi), JavaScript (orta), Java (temel), SQL (orta)\n• Araçlar: Git, Linux (temel), Excel, Figma (temel)\n• Diller: Türkçe (ana dil), İngilizce (B2)\nGönüllülük\nEtkinlik Sorumlusu, Örnek Üniversitesi Yazılım Kulübü\n2023 - 2025\n• 5 atölyenin planlanmasında ve duyurusunda görev aldı",
+  "analysis": {
+   "title": "Frontend Developer Intern",
+   "company": "Placeholder Labs",
+   "language": "en",
+   "summary": "Placeholder Labs is seeking a Frontend Developer Intern for a 6-month remote internship to build user interfaces using React and collaborate with the product team.",
+   "requirements": [
+    {
+     "text": "Currently enrolled in a computer science or software engineering degree",
+     "importance": "must"
+    },
+    {
+     "text": "Solid JavaScript, HTML and CSS",
+     "importance": "must"
+    },
+    {
+     "text": "Some experience with React",
+     "importance": "must"
+    },
+    {
+     "text": "Working knowledge of Git",
+     "importance": "must"
+    },
+    {
+     "text": "English at B2 level or above",
+     "importance": "must"
+    },
+    {
+     "text": "TypeScript",
+     "importance": "nice"
+    },
+    {
+     "text": "Experience with automated testing",
+     "importance": "nice"
+    },
+    {
+     "text": "Interest in accessibility",
+     "importance": "nice"
+    }
+   ],
+   "keywords": [
+    "React",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Git",
+    "REST API",
+    "Figma",
+    "TypeScript",
+    "automated testing",
+    "accessibility"
+   ]
+  },
+  "draft": {
+   "cv": {
+    "full_name": "Deniz Örnek",
+    "contact": [
+     "deniz.ornek@example.com",
+     "+90 555 000 00 00",
+     "İzmir",
+     "github.com/example-deniz"
+    ],
+    "headline": "Software Engineering Student",
+    "summary": "Software engineering student with experience in React, JavaScript, and Git. Completed two internships and three course projects.",
+    "sections": [
+     {
+      "title": "Skills",
+      "entries": [
+       {
+        "heading": "",
+        "subheading": "",
+        "bullets": [
+         "Programming: JavaScript (medium), Python (good), Java (basic), SQL (medium)",
+         "Tools: Git, Figma (basic), Linux (basic), Excel",
+         "Languages: Turkish (native), English (B2)"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Experience",
+      "entries": [
+       {
+        "heading": "Software Intern, Kurgu Teknoloji A.Ş.",
+        "subheading": "June 2025 - August 2025, İzmir",
+        "bullets": [
+         "Added 6 REST API endpoints to the stock tracking application developed with Flask",
+         "Optimized PostgreSQL queries to reduce report generation time from 12 seconds to 4 seconds",
+         "Wrote 35 unit tests with pytest",
+         "Participated in Git and code review processes within the team"
+        ]
+       },
+       {
+        "heading": "Data Analysis Intern, Hayali Perakende Ltd.",
+        "subheading": "July 2024 - August 2024, İzmir",
+        "bullets": [
+         "Cleaned weekly sales data using Excel and Python (pandas)",
+         "Supported the preparation of store-based sales reports"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Education",
+      "entries": [
+       {
+        "heading": "Örnek Üniversitesi, Software Engineering (Bachelor's)",
+        "subheading": "2022 - 2027 (expected)",
+        "bullets": [
+         "GPA: 3.21 / 4.00",
+         "Relevant courses: Data Structures, Database Systems, Software Testing, Statistics"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Projects",
+      "entries": [
+       {
+        "heading": "Campus Event Application",
+        "subheading": "2025",
+        "bullets": [
+         "Developed with React and Flask in a team of 4; built event pages for the front end"
+        ]
+       },
+       {
+        "heading": "House Price Prediction",
+        "subheading": "2025",
+        "bullets": [
+         "Built a regression model with scikit-learn and visualized results with matplotlib"
+        ]
+       },
+       {
+        "heading": "Library Automation",
+        "subheading": "2024",
+        "bullets": [
+         "Developed a desktop application using Java and MySQL"
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Volunteering",
+      "entries": [
+       {
+        "heading": "Event Coordinator, Örnek Üniversitesi Yazılım Kulübü",
+        "subheading": "2023 - 2025",
+        "bullets": [
+         "Participated in planning and announcing 5 workshops"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "cover_letter": [
+    "Dear Hiring Manager at Placeholder Labs,",
+    "I am writing to apply for the Frontend Developer Intern position. As a software engineering student with experience in React, JavaScript, and Git, I am eager to contribute to your product team.",
+    "During my recent internship at Kurgu Teknoloji A.Ş., I gained practical software development experience by working with REST APIs, Git, and writing unit tests. Furthermore, in my campus event application project, I used React to build frontend event pages within a team environment.",
+    "I meet all your core requirements, including being currently enrolled in a software engineering degree and having B2 level English. I look forward to the possibility of discussing how my background aligns with your needs.",
+    "Sincerely,",
+    "Deniz Örnek"
+   ],
+   "changes": [
+    "CV ve ön yazı ilana uyumlu olması için tamamen İngilizceye çevrildi.",
+    "Özet ve deneyim bölümlerinde React, JavaScript ve Git gibi ilan anahtar kelimeleri öne çıkarıldı.",
+    "Orijinal CV'de olmayan hiçbir bilgi eklenmedi, tüm tarih ve kurum bilgileri korundu."
+   ]
+  },
+  "first_issues": [],
+  "issues": [],
+  "weak_evidence": [],
+  "matches": {
+   "matches": [
+    {
+     "requirement_id": "R1",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R2",
+     "document_a": "partial",
+     "document_b": "partial"
+    },
+    {
+     "requirement_id": "R3",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R4",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R5",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R6",
+     "document_a": "missing",
+     "document_b": "missing"
+    },
+    {
+     "requirement_id": "R7",
+     "document_a": "met",
+     "document_b": "met"
+    },
+    {
+     "requirement_id": "R8",
+     "document_a": "missing",
+     "document_b": "missing"
+    }
+   ]
+  },
+  "before": {
+   "total": 69,
+   "requirements": 0.7692307692307693,
+   "keywords": 0.5,
+   "missing_keywords": [
+    "HTML",
+    "CSS",
+    "TypeScript",
+    "automated testing",
+    "accessibility"
+   ]
+  },
+  "after": {
+   "total": 69,
+   "requirements": 0.7692307692307693,
+   "keywords": 0.5,
+   "missing_keywords": [
+    "HTML",
+    "CSS",
+    "TypeScript",
+    "automated testing",
+    "accessibility"
+   ]
+  },
+  "ats_before": {
+   "total": 89,
+   "checks": [
+    {
+     "label": "E-posta okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "E-posta adresini düz metin yaz."
+    },
+    {
+     "label": "Telefon okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Telefonu düz metin yaz."
+    },
+    {
+     "label": "Standart başlık: Deneyim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Deneyim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Eğitim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Eğitim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Beceriler",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Beceriler\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Özet",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Ayrı satırda \"Özet\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Tek sütun, tablo ve görsel yok",
+     "value": 1.0,
+     "weight": 20,
+     "tip": "Bulunan: . Bunlar okuma sırasını bozabilir."
+    },
+    {
+     "label": "Tarihler okunuyor",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yılları dört haneli yaz (2024 - 2025)."
+    },
+    {
+     "label": "Madde işaretleri",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Görevleri maddeler hâlinde yaz."
+    },
+    {
+     "label": "Bozuk karakter yok",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yaygın bir yazı tipi kullan."
+    },
+    {
+     "label": "Uygun uzunluk",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "233 kelime. 100-1000 arası önerilir."
+    },
+    {
+     "label": "İlan terimleri CV'nin üst kısmında",
+     "value": 0.19999999999999996,
+     "weight": 15,
+     "tip": "Daha yukarıda geçmesi iyi olur: React, JavaScript, Git, Figma"
+    }
+   ]
+  },
+  "ats_after": {
+   "total": 100,
+   "checks": [
+    {
+     "label": "E-posta okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "E-posta adresini düz metin yaz."
+    },
+    {
+     "label": "Telefon okunuyor",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Telefonu düz metin yaz."
+    },
+    {
+     "label": "Standart başlık: Deneyim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Deneyim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Eğitim",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Eğitim\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Beceriler",
+     "value": 1.0,
+     "weight": 10,
+     "tip": "Ayrı satırda \"Beceriler\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Standart başlık: Özet",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Ayrı satırda \"Özet\" gibi bilinen bir başlık kullan."
+    },
+    {
+     "label": "Tek sütun, tablo ve görsel yok",
+     "value": 1.0,
+     "weight": 20,
+     "tip": "Bulunan: . Bunlar okuma sırasını bozabilir."
+    },
+    {
+     "label": "Tarihler okunuyor",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yılları dört haneli yaz (2024 - 2025)."
+    },
+    {
+     "label": "Madde işaretleri",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Görevleri maddeler hâlinde yaz."
+    },
+    {
+     "label": "Bozuk karakter yok",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "Yaygın bir yazı tipi kullan."
+    },
+    {
+     "label": "Uygun uzunluk",
+     "value": 1.0,
+     "weight": 5,
+     "tip": "242 kelime. 100-1000 arası önerilir."
+    },
+    {
+     "label": "İlan terimleri CV'nin üst kısmında",
+     "value": 1.0,
+     "weight": 15,
+     "tip": "Daha yukarıda geçmesi iyi olur: "
+    }
+   ]
+  },
+  "seconds": 29.13026770000033,
+  "steps": {
+   "İlan analiz ediliyor": 1.9741561999999249,
+   "CV ve ön yazı yazılıyor": 8.56765919999998,
+   "Doğruluk kontrol ediliyor": 14.201528600000529,
+   "Uyum puanı hesaplanıyor": 4.257883700000093
+  },
+  "usage": {
+   "input_tokens": 5260,
+   "output_tokens": 8842,
+   "calls": 4,
+   "waited": 29.0
+  }
+ }
+}
